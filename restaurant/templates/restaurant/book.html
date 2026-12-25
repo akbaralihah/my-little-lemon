@@ -1,0 +1,43 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block title %}Book | Little Lemon{% endblock %}
+
+{% block content %}
+<section>
+  <article>
+    <h1>Make a reservation</h1>
+    <div class="row">
+      <div class="column">
+        <form id="form" data-url="{% url 'bookings' %}">
+          {% csrf_token %}
+          <p>
+            <label for="first_name">Name:</label>
+            <input type="text" id="first_name" placeholder="Your Name" maxlength="200" required>
+          </p>
+          <p>
+            <label for="reservation_date">Reservation date:</label>
+            <input type="date" id="reservation_date" value="{{ today|date:'Y-m-d' }}" min="{{ today|date:'Y-m-d' }}" required>
+          </p>
+          <p>
+            <label for="reservation_slot">Reservation time:</label>
+            <select id="reservation_slot" required>
+              <option value="" disabled selected>Select time</option>
+              {% for value, label in slots %}<option value="{{ value }}">{{ label }}</option>
+              {% endfor %}
+            </select>
+          </p>
+          <button type="submit" id="button">Reserve</button>
+          <p id="message" role="status"></p>
+        </form>
+      </div>
+      <div class="column">
+        <h2>Bookings For <span id="today"></span></h2>
+        <div id="bookings"></div>
+      </div>
+    </div>
+  </article>
+</section>
+{% endblock %}
+
+{% block scripts %}<script src="{% static 'restaurant/js/booking.js' %}"></script>{% endblock %}

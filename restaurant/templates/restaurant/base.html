@@ -1,0 +1,20 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Little Lemon{% endblock %}</title>
+    <meta name="description" content="Little Lemon is a family owned Mediterranean restaurant in Chicago, focused on traditional recipes served with a modern twist.">
+    <link rel="icon" href="{% static 'restaurant/img/favicon.ico' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla&family=Markazi+Text:wght@500&display=swap">
+    <link rel="stylesheet" href="{% static 'restaurant/css/style.css' %}">
+  </head>
+  <body>
+    {% include 'restaurant/partials/header.html' %}
+    <main>{% block content %}{% endblock %}</main>
+    {% include 'restaurant/partials/footer.html' %}
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

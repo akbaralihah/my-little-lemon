@@ -1,0 +1,122 @@
+[
+  {
+    "model": "restaurant.category",
+    "pk": 1,
+    "fields": {
+      "title": "Appetizers",
+      "slug": "appetizers"
+    }
+  },
+  {
+    "model": "restaurant.category",
+    "pk": 2,
+    "fields": {
+      "title": "Main dishes",
+      "slug": "main-dishes"
+    }
+  },
+  {
+    "model": "restaurant.category",
+    "pk": 3,
+    "fields": {
+      "title": "Desserts",
+      "slug": "desserts"
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 1,
+    "fields": {
+      "title": "Hummus",
+      "price": "6.50",
+      "featured": false,
+      "category": 1,
+      "description": "Creamy chickpea dip with tahini, garlic and lemon juice, served with warm pita.",
+      "image": ""
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 2,
+    "fields": {
+      "title": "Fried Calamari",
+      "price": "9.75",
+      "featured": false,
+      "category": 1,
+      "description": "Crispy squid rings with a squeeze of lemon and garlic aioli.",
+      "image": ""
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 3,
+    "fields": {
+      "title": "Moussaka",
+      "price": "16.00",
+      "featured": false,
+      "category": 2,
+      "description": "Baked layers of eggplant and spiced minced meat under a golden béchamel crust.",
+      "image": ""
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 4,
+    "fields": {
+      "title": "Lemon Risotto",
+      "price": "14.25",
+      "featured": false,
+      "category": 2,
+      "description": "Slow-cooked arborio rice with lemon zest, butter and parmesan.",
+      "image": ""
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 5,
+    "fields": {
+      "title": "Sea Bass",
+      "price": "21.50",
+      "featured": false,
+      "category": 2,
+      "description": "Grilled sea bass with olive oil, herbs and lemon.",
+      "image": "restaurant/img/menu_items/grilled-fish.jpg"
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 6,
+    "fields": {
+      "title": "Lamb Kofta",
+      "price": "17.00",
+      "featured": false,
+      "category": 2,
+      "description": "Spiced lamb skewers from the grill, served with yogurt sauce.",
+      "image": "restaurant/img/grill.jpg"
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 7,
+    "fields": {
+      "title": "Lemon Tart",
+      "price": "7.25",
+      "featured": false,
+      "category": 3,
+      "description": "Crisp pastry filled with tangy lemon cream.",
+      "image": "restaurant/img/menu_items/lemon-dessert.jpg"
+    }
+  },
+  {
+    "model": "restaurant.menuitem",
+    "pk": 8,
+    "fields": {
+      "title": "Panna Cotta",
+      "price": "6.75",
+      "featured": false,
+      "category": 3,
+      "description": "Silky vanilla cream dessert with berry sauce.",
+      "image": ""
+    }
+  }
+]

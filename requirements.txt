@@ -1,0 +1,4 @@
+Django>=5.2,<5.3
+djangorestframework>=3.16,<4
+djoser>=2.3,<3
+django-filter>=25,<26
